@@ -7,7 +7,7 @@ import seaborn as sns
 import plotly.figure_factory as ff
 import plotly.graph_objects as go
 import numpy as np
-from scipy.stats import gaussian_kde
+
 df= pd.read_csv('athlete_events.csv')
 region_df = pd.read_csv('noc_regions.csv')
 
